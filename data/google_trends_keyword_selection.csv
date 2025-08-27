@@ -1,0 +1,21 @@
+Keyword,Source(s),Retained?,Reason (if excluded),Notes
+pollinator garden,"Literature, Google Trends",✅,,Core term in outreach and research
+garden for biodiversity,"NGO sites, Trends related terms",✅,,"Slightly abstract, but matches intent"
+how to plant a native garden,"Google Suggest, NGO pages",✅,,Captures informational search
+how to attract pollinators,"Google Suggest, Trends",✅,,Covers behavioral intent
+native plant seeds,"NGO, online shops",✅,,Practical & intent-based term
+wildflower seeds,"Thesaurus, Trends",✅,,"Very common, widely searched"
+pollinator plants,"Trends, NGO",✅,,Widely used in outreach
+buy native plants,Google Suggest,✅,,Shopping-intent keyword
+english garden,Literature,✅,,Control/comparison keyword (aesthetic)
+bee-friendly garden,"NGO, Trends",✅,,Popular phrase in outreach
+native wildflowers,"NGO, Google Suggest",✅,,Common variation of native plants
+habitat garden,Literature,✅,,Synonym with ecological emphasis
+xeriscape,"Literature, Thesaurus",❌,"Region-specific (drylands), less relevant",Could bias global data toward US Southwest
+sustainable gardening,"NGO, Thesaurus",❌,Too broad,"Includes compost, water use, etc."
+butterfly garden,"NGO, Google Suggest",✅,,"Specific, emotionally engaging"
+garden insects,"Thesaurus, Trends",❌,Too vague / ambiguous,Could include pests
+native shrubs,NGO websites,✅,,Specific group under native plants
+backyard biodiversity,"Literature, Trends",✅,,"Public-facing term, captures concept well"
+urban gardening,Trends,❌,Too broad,Often unrelated to biodiversity
+companion planting,"Trends, Literature",❌,Too specialized,Not directly linked to biodiversity
